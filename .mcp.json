@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midify": {
+      "type": "http",
+      "url": "https://mcp.midify.app/mcp/claude"
+    }
+  }
+}
