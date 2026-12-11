@@ -4,5 +4,9 @@
   "description": "Compose and play MIDI music, edit arrangements, and reopen saved songs from your Midify library.",
   "author": { "name": "Ailmind (Midify)" },
   "homepage": "https://ailmind.com/portfolio/midify/",
+  "repository": "https://github.com/aIlminds/midify-claude-plugin",
+  "documentationUrl": "https://github.com/aIlminds/midify-claude-plugin#readme",
+  "supportUrl": "https://ailmind.com/contact/",
+  "termsOfServiceUrl": "https://ailmind.com/midify-terms/",
   "privacyPolicyUrl": "https://ailmind.com/midify-privacy/"
 }
