@@ -1,6 +1,6 @@
 {
   "name": "midify",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Compose and play MIDI music, edit arrangements, and reopen saved songs from your Midify library.",
   "keywords": ["MIDI", "music composition", "songwriting", "arrangement", "piano roll"],
   "classification": {
