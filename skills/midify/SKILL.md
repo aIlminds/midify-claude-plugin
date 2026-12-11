@@ -30,4 +30,4 @@ Use a quarter note as the duration unit. Each section has one conductor voice wh
 
 Write accidentals explicitly. Uppercase `C` is MIDI 60, lowercase `c` is 72, and `C,` is 48. Programs range from 0 to 127. Channels range from 1 to 16. A percussion track uses channel 10 and `percussion=true`. Kick is `C,,`, snare is `D,,`, and closed hi-hat is `^F,,`.
 
-Give each section and lane a short musical story, then write notes that realize it. For a small edit, keep the parts and stories that still fit. Retain held notes across a barline using ties, and adjust expression to swell a sustained note. The full score notation reference in the bundled README covers reusable phrases, automation curves, numbered lanes, overlapping notes and controller changes.
+Give each section and lane a short musical story, then write notes that realize it. For a small edit, keep the parts and stories that still fit. Retain held notes across a barline using ties, and adjust expression to swell a sustained note. The worked arrangement in the bundled README shows two tracks, chord voicing, drum timing and expression.
