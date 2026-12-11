@@ -5,6 +5,8 @@ description: "Use when composing, writing, editing or changing a song in Midify.
 
 # Midify notation
 
+For a new song, discover and call `midify.create_song` with the complete score. It supports a guest draft without sign-in. Deliver the song through the Midify player. Only generate a notation file if the user asks for one. If the tool is unavailable, ask the user to enable the Midify connector for this chat and retry. To edit a guest song, pass its `guest:` draft ID as the songId to `midify.edit_song` with its revision. Guests get up to three free AI edits per song; when a call needs sign-in, the host asks for it and the same call then saves the song to the account. For older `widget:` IDs, use `midify.connect_account` first.
+
 ## Minimal complete document
 
 ```text
