@@ -1,6 +1,6 @@
 {
   "name": "midify",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "description": "Compose and play MIDI music, edit arrangements, and reopen saved songs from your Midify library.",
   "keywords": ["MIDI", "music composition", "songwriting", "arrangement", "piano roll"],
   "classification": {
@@ -9,7 +9,7 @@
     "life_area": "music",
     "subject": "the-arts"
   },
-  "author": { "name": "Ailmind" },
+  "author": { "name": "Ailmind (Midify)" },
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://ailmind.com/portfolio/midify/",
   "repository": "https://github.com/aIlminds/midify-claude-plugin",
